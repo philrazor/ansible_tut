@@ -1,0 +1,11 @@
+
+---
+- hosts: all
+  become: true
+
+  tasks:
+    - name: Install Apache
+      package:
+        name: apache2
+        state: present
+
